@@ -108,7 +108,7 @@ endmodule
 
 State transition (en = 1, rst = 0 unless noted)
 
-<img width="406" height="205" alt="image" src="https://github.com/user-attachments/assets/f67141a6-9926-4baa-b4fc-af002e8f4824" />
+<img width="406" height="205" alt="image" src="https://github.com/user-attachments/assets/f67141a6-9926-4baa-b4fc-af002e8f4824" /
 
 ## Simulation Procedure
 
@@ -166,7 +166,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
-<img width="1920" height="1080" alt="Screenshot 2026-12-04 084704" src="https://github.com/user-attachments/assets/916d2d6b-5ddd-428f-8122-1fc63a2d3821" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-04 084655" src="https://github.com/user-attachments/assets/288204b0-d8ee-44eb-a0d2-38e635baeef6" />
+
 
 ## Viva-Voce Questions
 
